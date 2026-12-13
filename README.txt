@@ -16,6 +16,10 @@ It reads section data from individual text files and generates a vertical sectio
 The analysis also calculates section length, mean facies unit thickness, Pc, and Pa, and stores the results in a summary
 matrix that can be exported for further analysis.
 
+Published on Journal of Sedimentary Research, 2026 
+Title: ORDER, DISORDER, ALTERNATIONS, AND CYCLES: ROBUST ANALYSIS OF PATTERNS IN VERTICAL FACIES SUCCESSIONS USING A MOVING-WINDOW METHOD
+DOI: 10.2110/jsr.2025.115
+
 Folder Structure
 ----------------
 Keep the MATLAB script and the "section data" folder in the same directory:
