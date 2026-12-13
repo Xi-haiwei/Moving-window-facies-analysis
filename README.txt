@@ -17,8 +17,9 @@ The analysis also calculates section length, mean facies unit thickness, Pc, and
 matrix that can be exported for further analysis.
 
 Published on Journal of Sedimentary Research, 2026 
-Title: ORDER, DISORDER, ALTERNATIONS, AND CYCLES: ROBUST ANALYSIS OF PATTERNS IN VERTICAL FACIES SUCCESSIONS USING A MOVING-WINDOW METHOD
-DOI: 10.2110/jsr.2025.115
+Title: Order, disorder, alternations, and cycles: robust analysis of patterns in vertical facies successions using a moving-window method
+DOI: https://doi.org/10.2110/jsr.2025.115
+Full text available at: https://livrepository.liverpool.ac.uk/3197660/
 
 Folder Structure
 ----------------
