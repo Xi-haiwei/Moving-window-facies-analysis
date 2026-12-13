@@ -7,7 +7,7 @@ Dr. Haiwei Xi [1] and Prof. Peter Burgess [2]
 Affiliation [1]: China National Offshore Oil Corporate, Shanghai, China.
 Affiliation [2]: University of Liverpool, U.K.
 Email: haiwei-geo@outlook.com
-GitHub: [Your GitHub profile or repository link]
+GitHub: [https://github.com/Xi-haiwei]
 
 Overview
 --------
