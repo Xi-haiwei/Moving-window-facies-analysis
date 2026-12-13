@@ -83,6 +83,9 @@ In the current script, a window is counted as showing strong evidence for order 
 
 The summary matrix is created in the MATLAB workspace. The save command in the current script is commented out, so save or export the matrix manually if you want to retain the results after the MATLAB session ends.
 
+## Results
+<img width="2856" height="5192" alt="Figure4-v6" src="https://github.com/user-attachments/assets/9f4f6a11-8cd7-43e9-a594-23bb5193603f" />
+
 ## Citation
 
 If you use this code in your research, please cite the associated publication:
