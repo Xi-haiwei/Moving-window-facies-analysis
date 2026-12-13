@@ -8,7 +8,9 @@ close all
 clear all;
 clc;
 
-files = dir(fullfile("sectionData\Synthetic\", '*.txt'));
+
+sectionFolder = fullfile("sectionData", "Synthetic");
+files = dir(fullfile(sectionFolder, "*.txt"));
 numberOfSects = length(files);
 summaryMetricsAllSections = zeros(numberOfSects, 4);
 data.plot=1; %Boolean flag to plot results 
@@ -59,7 +61,7 @@ end
 
 fileName = strcat("results\summaryMetricsAllSections.mat");
 % save (fileName,"summaryMetricsAllSections")
-% summaryMetricsAllSections
+ summaryMetricsAllSections
 
 function [PmMatrix, DCIMatrix] = movingWindowAnalysisIterations(data, minWindowSize, maxWindowSize)
 
