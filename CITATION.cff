@@ -1,0 +1,29 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article."
+title: "Moving-window analysis of vertical facies successions"
+version: 1.0.0
+date-released: 2026-12-13
+type: software
+
+authors:
+  - family-names: "Xi"
+    given-names: "Haiwei"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Xi"
+      given-names: "Haiwei"
+    - family-names: "Burgess"
+      given-names: "Peter M."
+    - family-names: "Jerrett"
+      given-names: "Rhodri M."
+  title: "Order, disorder, alternations and cycles: robust analysis of patterns in vertical facies successions using a moving-window method"
+  journal: "Journal of Sedimentary Research"
+  year: 2026
+  volume: 96
+  issue: 2
+  start: 172
+  end: 189
+  doi: "10.2110/jsr.2025.115"
